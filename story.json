@@ -1,0 +1,2268 @@
+{
+ "title": "China 1937-1945: Eight Years of War",
+ "fps": 30,
+ "durationSec": 46.44,
+ "voice": "voice.mp3",
+ "basemap": "basemap/borders.geojson",
+ "cast": {
+  "japan": {
+   "name": "Japanese general",
+   "costume": {
+    "coat": "#6b6a3a",
+    "belt": "#3a2a1a",
+    "hat": "cap",
+    "hatColor": "#6b6a3a",
+    "hair": "none",
+    "beard": "moustache",
+    "beardColor": "#1a1a1a",
+    "epaulets": true,
+    "collar": "tie"
+   }
+  },
+  "chiang": {
+   "name": "Chinese leader",
+   "costume": {
+    "coat": "#6f8196",
+    "belt": "#3a2a1a",
+    "hat": "cap",
+    "hatColor": "#6f8196",
+    "hair": "none",
+    "collar": "none"
+   }
+  },
+  "jsoldier": {
+   "name": "Japanese soldier",
+   "costume": {
+    "coat": "#6b6a3a",
+    "belt": "#3a2a1a",
+    "hat": "cap",
+    "hatColor": "#6b6a3a"
+   }
+  },
+  "csoldier": {
+   "name": "Chinese soldier",
+   "costume": {
+    "coat": "#8aa0b4",
+    "belt": "#3a2a1a",
+    "hat": "cap",
+    "hatColor": "#8aa0b4"
+   }
+  },
+  "us": {
+   "name": "American",
+   "costume": {
+    "coat": "#2a3f7a",
+    "vest": "#f1ead6",
+    "hat": "tophat",
+    "hatColor": "#2a3f7a",
+    "beard": "goatee",
+    "beardColor": "#eeeeee",
+    "collar": "tie"
+   }
+  },
+  "europe": {
+   "name": "European",
+   "costume": {
+    "coat": "#5a3a5a",
+    "vest": "#efe6cf",
+    "hat": "tophat",
+    "hatColor": "#333333",
+    "beard": "moustache",
+    "beardColor": "#3a2717",
+    "collar": "cravat"
+   }
+  },
+  "soviet": {
+   "name": "Soviet soldier",
+   "costume": {
+    "coat": "#3C8D3C",
+    "belt": "#3a2a1a",
+    "hat": "cap",
+    "hatColor": "#3C8D3C"
+   }
+  },
+  "mao": {
+   "name": "Communist leader",
+   "costume": {
+    "coat": "#6b7a4b",
+    "hat": "cap",
+    "hatColor": "#6b7a4b",
+    "hair": "short",
+    "hairColor": "#1a1a1a",
+    "collar": "none"
+   }
+  }
+ },
+ "beats": [
+  {
+   "start": 0,
+   "end": 4.4,
+   "year": "1937",
+   "camera": {
+    "center": [
+     122,
+     35
+    ],
+    "zoom": 5
+   },
+   "highlights": [
+    {
+     "match": [
+      "Japan",
+      "Japanese Empire",
+      "Empire of Japan"
+     ],
+     "by": "SUBJECTO",
+     "fill": "#B8325A",
+     "label": "Japan",
+     "flag": "jp",
+     "t": 0.3,
+     "labelAt": [
+      138,
+      37
+     ]
+    },
+    {
+     "match": [
+      "Japan",
+      "Korea",
+      "Chosen",
+      "Taiwan",
+      "Formosa"
+     ],
+     "by": "NAME",
+     "fill": "#B8325A",
+     "t": 0.3
+    },
+    {
+     "match": [
+      "China",
+      "Republic of China",
+      "Chinese Republic",
+      "Nationalist China",
+      "Kuomintang"
+     ],
+     "by": "NAME",
+     "fill": "#2F6FD0",
+     "label": "China",
+     "flag": "roc",
+     "t": 2.8,
+     "labelAt": [
+      108,
+      33
+     ]
+    },
+    {
+     "match": [
+      "China",
+      "Republic of China",
+      "Chinese Republic",
+      "Nationalist China",
+      "Kuomintang"
+     ],
+     "by": "SUBJECTO",
+     "fill": "#2F6FD0",
+     "t": 2.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "japan",
+     "at": [
+      134,
+      39
+     ],
+     "face": "left",
+     "pose": "point",
+     "expr": "smug",
+     "hold": "sword",
+     "enter": 0.3,
+     "size": 1.2
+    },
+    {
+     "id": "chiang",
+     "at": [
+      106,
+      39
+     ],
+     "face": "right",
+     "pose": "shrug",
+     "expr": "worried",
+     "enter": 3.0
+    }
+   ],
+   "props": [
+    {
+     "icon": "question",
+     "at": [
+      94,
+      38
+     ],
+     "t": 3.3,
+     "size": 0.9
+    }
+   ],
+   "note": "0-2.6 Japan lit RED (+Korea, Taiwan); 2.8 China lit BLUE (NAME+SUBJECTO match); question mark on 'almost nothing'."
+  },
+  {
+   "start": 4.4,
+   "end": 7.0,
+   "camera": {
+    "center": [
+     114,
+     34
+    ],
+    "zoom": 6,
+    "move": 1.0
+   },
+   "rewind": true,
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      113.222,
+      38
+     ],
+     "face": "left",
+     "pose": "sad",
+     "expr": "sad",
+     "fall": 1.4
+    },
+    {
+     "id": "japan",
+     "at": [
+      122,
+      41
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin",
+     "hold": "sword",
+     "enter": 0.1
+    }
+   ],
+   "callout": {
+    "text": "EIGHT YEARS LATER",
+    "at": [
+     104,
+     41
+    ],
+    "t": 0.2
+   },
+   "note": "'Eight years later... on their knees': China tips over. Rewind on last 0.9s."
+  },
+  {
+   "start": 7.0,
+   "end": 9.6,
+   "year": "1931",
+   "camera": {
+    "center": [
+     126,
+     42
+    ],
+    "zoom": 11,
+    "move": 1.1
+   },
+   "highlights": [
+    {
+     "match": [
+      "China",
+      "Republic of China",
+      "Chinese Republic",
+      "Nationalist China",
+      "Kuomintang"
+     ],
+     "by": "SUBJECTO",
+     "fill": "#2F6FD0",
+     "t": 0.0
+    },
+    {
+     "match": [
+      "China",
+      "Republic of China",
+      "Chinese Republic",
+      "Nationalist China",
+      "Kuomintang"
+     ],
+     "by": "NAME",
+     "fill": "#2F6FD0",
+     "t": 0.0
+    },
+    {
+     "match": [
+      "Manchukuo",
+      "Manchuria"
+     ],
+     "by": "NAME",
+     "fill": "#B8325A",
+     "t": 1.8
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      130,
+      35
+     ],
+     "to": [
+      124,
+      42.5
+     ],
+     "kind": "attack",
+     "color": "#B8325A",
+     "t0": 0.5,
+     "t1": 1.7
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      123.4,
+      41.8
+     ],
+     "label": "Manchuria",
+     "icon": "city",
+     "t": 1.6,
+     "labelSide": "right",
+     "size": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "id": "jsoldier",
+     "at": [
+      130.5,
+      44
+     ],
+     "face": "left",
+     "pose": "fight",
+     "expr": "angry",
+     "hold": "musket",
+     "enter": 0.4
+    }
+   ],
+   "note": "1931: arrow into Manchuria on 'Manchuria', region turns Japan colour."
+  },
+  {
+   "start": 9.6,
+   "end": 11.9,
+   "year": "1937",
+   "camera": {
+    "center": [
+     116.3,
+     39.9
+    ],
+    "zoom": 30,
+    "move": 0.8
+   },
+   "pins": [
+    {
+     "at": [
+      116.21,
+      39.85
+     ],
+     "label": "Marco Polo Bridge",
+     "icon": "castle",
+     "t": 0.2,
+     "labelSide": "bottom",
+     "size": 0.95
+    }
+   ],
+   "props": [
+    {
+     "icon": "battle",
+     "at": [
+      116.2,
+      39.95
+     ],
+     "t": 1.0,
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "jsoldier",
+     "at": [
+      118.099,
+      39.9
+     ],
+     "face": "left",
+     "pose": "fight",
+     "expr": "angry",
+     "hold": "sword",
+     "enter": 0.3
+    },
+    {
+     "id": "csoldier",
+     "at": [
+      114.321,
+      39.9
+     ],
+     "face": "right",
+     "pose": "fight",
+     "expr": "angry",
+     "hold": "sword",
+     "enter": 0.5
+    }
+   ],
+   "note": "'One bridge sparked total war': battle burst on 'sparked' (~10.5s).",
+   "highlights": [
+    {
+     "match": [
+      "China",
+      "Republic of China",
+      "Chinese Republic",
+      "Nationalist China",
+      "Kuomintang"
+     ],
+     "by": "SUBJECTO",
+     "fill": "#2F6FD0",
+     "t": 0.0
+    },
+    {
+     "match": [
+      "China",
+      "Republic of China",
+      "Chinese Republic",
+      "Nationalist China",
+      "Kuomintang"
+     ],
+     "by": "NAME",
+     "fill": "#2F6FD0",
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "start": 11.9,
+   "end": 13.95,
+   "camera": {
+    "center": [
+     120,
+     32
+    ],
+    "zoom": 16,
+    "move": 0.8
+   },
+   "routes": [
+    {
+     "from": [
+      121.5,
+      31.2
+     ],
+     "to": [
+      118.8,
+      32.06
+     ],
+     "kind": "attack",
+     "color": "#B8325A",
+     "t0": 0.9,
+     "t1": 1.8
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      121.47,
+      31.23
+     ],
+     "label": "Shanghai",
+     "icon": "fire",
+     "t": 0.1,
+     "labelSide": "right",
+     "size": 0.95
+    },
+    {
+     "at": [
+      118.8,
+      32.06
+     ],
+     "label": "Nanjing",
+     "icon": "capital",
+     "t": 1.2,
+     "labelSide": "left",
+     "size": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "id": "jsoldier",
+     "at": [
+      120.2,
+      33.3
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin",
+     "hold": "musket",
+     "enter": 0.8,
+     "size": 0.9
+    }
+   ],
+   "note": "Shanghai burns (11.9-12.9) then Nanjing falls (13.05)."
+  },
+  {
+   "start": 13.95,
+   "end": 16.9,
+   "camera": {
+    "center": [
+     118.8,
+     32.06
+    ],
+    "zoom": 34,
+    "move": 0.8
+   },
+   "pins": [
+    {
+     "at": [
+      118.8,
+      32.06
+     ],
+     "label": "Nanjing",
+     "icon": "capital",
+     "t": 0.0,
+     "labelSide": "right",
+     "size": 0.9
+    }
+   ],
+   "props": [
+    {
+     "icon": "skull",
+     "at": [
+      118.5,
+      31.9
+     ],
+     "t": 0.5,
+     "size": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "csoldier",
+     "at": [
+      117.029,
+      31.95
+     ],
+     "face": "right",
+     "pose": "sad",
+     "expr": "sad",
+     "enter": 0.2,
+     "fall": 1.6
+    }
+   ],
+   "callout": {
+    "text": "200,000 KILLED",
+    "at": [
+     118.8,
+     32.06
+    ],
+    "t": 0.4
+   },
+   "note": "'200,000 killed in six weeks' at 14.3s."
+  },
+  {
+   "start": 16.9,
+   "end": 18.37,
+   "mode": "scene",
+   "env": "field",
+   "characters": [
+    {
+     "id": "us",
+     "x": 0.28,
+     "y": 0.82,
+     "face": "left",
+     "pose": "shrug",
+     "expr": "smug",
+     "enter": 0.1
+    },
+    {
+     "id": "europe",
+     "x": 0.74,
+     "y": 0.82,
+     "face": "right",
+     "pose": "shrug",
+     "expr": "smug",
+     "enter": 0.3,
+     "bubble": {
+      "text": "NOT MY PROBLEM",
+      "t": 0.5,
+      "style": "cloud",
+      "dur": 0.9
+     }
+    }
+   ],
+   "note": "'The world looked away' (16.9-17.85): both face away."
+  },
+  {
+   "start": 18.37,
+   "end": 20.3,
+   "camera": {
+    "center": [
+     113.5,
+     32
+    ],
+    "zoom": 6.5,
+    "move": 0.9
+   },
+   "pins": [
+    {
+     "at": [
+      121.47,
+      31.23
+     ],
+     "label": "Shanghai",
+     "icon": "city",
+     "t": 0.2,
+     "labelSide": "right",
+     "size": 0.9
+    },
+    {
+     "at": [
+      118.8,
+      32.06
+     ],
+     "label": "Nanjing",
+     "icon": "city",
+     "t": 0.6,
+     "labelSide": "top",
+     "size": 0.9
+    },
+    {
+     "at": [
+      114.3,
+      30.6
+     ],
+     "label": "Wuhan",
+     "icon": "city",
+     "t": 1.0,
+     "labelSide": "bottom",
+     "size": 0.9
+    }
+   ],
+   "props": [
+    {
+     "icon": "coins",
+     "at": [
+      100.3,
+      36.2
+     ],
+     "t": 0.4,
+     "count": 3,
+     "size": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      106,
+      34.6
+     ],
+     "face": "left",
+     "pose": "give",
+     "expr": "worried",
+     "hold": "map",
+     "enter": 0.2
+    }
+   ],
+   "note": "'China traded cities for time': cities pop, coins change hands."
+  },
+  {
+   "start": 20.3,
+   "end": 22.7,
+   "camera": {
+    "center": [
+     110,
+     31
+    ],
+    "zoom": 10,
+    "move": 0.9
+   },
+   "routes": [
+    {
+     "from": [
+      114.3,
+      30.6
+     ],
+     "to": [
+      106.55,
+      29.56
+     ],
+     "kind": "march",
+     "color": "#D9A21B",
+     "t0": 0.2,
+     "t1": 1.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      106.55,
+      29.56
+     ],
+     "label": "Chongqing",
+     "icon": "capital",
+     "t": 1.2,
+     "labelSide": "bottom",
+     "size": 0.95
+    }
+   ],
+   "props": [
+    {
+     "icon": "fire",
+     "at": [
+      110,
+      31.4
+     ],
+     "t": 1.5,
+     "size": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      113,
+      31.5
+     ],
+     "moveTo": [
+      101,
+      30.4
+     ],
+     "moveStart": 0.2,
+     "moveEnd": 1.3,
+     "face": "left",
+     "pose": "hold",
+     "expr": "worried",
+     "hold": "torch",
+     "enter": 0.1
+    }
+   ],
+   "note": "'Retreat to Chongqing' (20.3) then 'burn the roads' (21.7): fire lights."
+  },
+  {
+   "start": 22.7,
+   "end": 23.85,
+   "camera": {
+    "center": [
+     114.5,
+     34
+    ],
+    "zoom": 16,
+    "move": 0.7
+   },
+   "routes": [
+    {
+     "from": [
+      113.65,
+      34.9
+     ],
+     "to": [
+      117,
+      33
+     ],
+     "kind": "line",
+     "color": "#4FA3D9",
+     "t0": 0.1,
+     "t1": 1.0,
+     "label": "Flood"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      113.65,
+      34.9
+     ],
+     "label": "Yellow River",
+     "icon": "exclaim",
+     "t": 0.1,
+     "labelSide": "left",
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "csoldier",
+     "at": [
+      117.192,
+      34.5
+     ],
+     "face": "left",
+     "pose": "point",
+     "expr": "grin",
+     "hold": "pointer",
+     "enter": 0.1
+    }
+   ],
+   "note": "'Break the dikes' (22.8-23.5)."
+  },
+  {
+   "start": 23.85,
+   "end": 25.0,
+   "camera": {
+    "center": [
+     106.55,
+     29.8
+    ],
+    "zoom": 22,
+    "move": 0.6
+   },
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      103.974,
+      29.5
+     ],
+     "face": "right",
+     "pose": "hold",
+     "expr": "angry",
+     "hold": "flag",
+     "holdFlag": "roc",
+     "enter": 0.05,
+     "size": 1.3,
+     "bubble": {
+      "text": "NEVER!",
+      "t": 0.3,
+      "style": "badge"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      106.55,
+      29.56
+     ],
+     "label": "Chongqing",
+     "icon": "capital",
+     "t": 0.0,
+     "labelSide": "right",
+     "size": 0.8
+    }
+   ],
+   "note": "'Never surrender' (23.9-24.6)."
+  },
+  {
+   "start": 25.0,
+   "end": 26.4,
+   "camera": {
+    "center": [
+     118,
+     30
+    ],
+    "zoom": 6.5,
+    "move": 0.8
+   },
+   "routes": [
+    {
+     "from": [
+      117.2,
+      39.1
+     ],
+     "to": [
+      113.3,
+      23.1
+     ],
+     "via": [
+      123,
+      31
+     ],
+     "kind": "march",
+     "color": "#B8325A",
+     "t0": 0.1,
+     "t1": 1.2,
+     "label": "The coast"
+    }
+   ],
+   "characters": [
+    {
+     "id": "jsoldier",
+     "at": [
+      122.5,
+      29.5
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin",
+     "hold": "flag",
+     "holdFlag": "jp",
+     "enter": 0.2
+    }
+   ],
+   "note": "'Japan took the coast' (25.0-26.1): march line along coast, Japan flag on the coast."
+  },
+  {
+   "start": 26.4,
+   "end": 27.95,
+   "camera": {
+    "center": [
+     104,
+     31
+    ],
+    "zoom": 8,
+    "move": 0.7
+   },
+   "pins": [
+    {
+     "at": [
+      98,
+      30
+     ],
+     "label": "Mountains",
+     "icon": "mountain",
+     "t": 0.1,
+     "labelSide": "top",
+     "size": 1.0
+    },
+    {
+     "at": [
+      110,
+      33
+     ],
+     "icon": "mountain",
+     "t": 0.4,
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      104,
+      31
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "hold": "flag",
+     "holdFlag": "roc",
+     "enter": 0.2
+    }
+   ],
+   "note": "'China kept the mountains' (26.4-27.45): inland, west."
+  },
+  {
+   "start": 27.95,
+   "end": 29.55,
+   "year": "1941",
+   "camera": {
+    "center": [
+     -157.9,
+     21.4
+    ],
+    "zoom": 28,
+    "move": 0.7
+   },
+   "routes": [
+    {
+     "from": [
+      -165,
+      27
+     ],
+     "to": [
+      -157.97,
+      21.37
+     ],
+     "kind": "attack",
+     "color": "#B8325A",
+     "t0": 0.4,
+     "t1": 1.0
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -157.97,
+      21.37
+     ],
+     "label": "Pearl Harbor",
+     "icon": "fire",
+     "t": 0.9,
+     "labelSide": "right",
+     "size": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "id": "us",
+     "at": [
+      -159.994,
+      20.9
+     ],
+     "face": "right",
+     "pose": "shock",
+     "expr": "jawdrop",
+     "enter": 0.4
+    }
+   ],
+   "note": "'Then Pearl Harbor' (28.0-28.9). Short camera move so Hawaii is on screen at once."
+  },
+  {
+   "start": 29.55,
+   "end": 32.4,
+   "year": "1944",
+   "camera": {
+    "center": [
+     110,
+     31
+    ],
+    "zoom": 9,
+    "move": 1.0
+   },
+   "routes": [
+    {
+     "from": [
+      114.3,
+      30.6
+     ],
+     "to": [
+      106.9,
+      29.6
+     ],
+     "kind": "attack",
+     "color": "#B8325A",
+     "t0": 1.2,
+     "t1": 2.4
+    }
+   ],
+   "characters": [
+    {
+     "id": "jsoldier",
+     "at": [
+      112.846,
+      31.2
+     ],
+     "face": "left",
+     "pose": "fight",
+     "expr": "angry",
+     "hold": "sword",
+     "enter": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      106.55,
+      29.56
+     ],
+     "label": "Chongqing",
+     "icon": "capital",
+     "t": 0.5,
+     "labelSide": "bottom",
+     "size": 0.95
+    }
+   ],
+   "note": "'In 1944, Japan reached Chongqing' (29.5-31.96)."
+  },
+  {
+   "start": 32.4,
+   "end": 33.75,
+   "camera": {
+    "center": [
+     106.55,
+     29.8
+    ],
+    "zoom": 24,
+    "move": 0.6
+   },
+   "pins": [
+    {
+     "at": [
+      106.55,
+      29.56
+     ],
+     "label": "Chongqing",
+     "icon": "capital",
+     "t": 0.0,
+     "labelSide": "right",
+     "size": 0.8
+    }
+   ],
+   "props": [
+    {
+     "icon": "check",
+     "at": [
+      106.3,
+      30.1
+     ],
+     "t": 0.4,
+     "size": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      104.189,
+      29.4
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0.05,
+     "bubble": {
+      "text": "HELD!",
+      "t": 0.3,
+      "style": "speech"
+     }
+    }
+   ],
+   "note": "'The city held' (32.4-33.1)."
+  },
+  {
+   "start": 33.75,
+   "end": 36.1,
+   "year": "1945",
+   "camera": {
+    "center": [
+     132,
+     34
+    ],
+    "zoom": 14,
+    "move": 1.0
+   },
+   "characters": [
+    {
+     "id": "japan",
+     "at": [
+      135.5,
+      37.5
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin",
+     "hold": "sword",
+     "enter": 0.4,
+     "poseAt": [
+      {
+       "t": 1.6,
+       "pose": "shock",
+       "expr": "worried"
+      }
+     ]
+    }
+   ],
+   "callout": {
+    "text": "AUGUST 1945",
+    "at": [
+     132,
+     34.5
+    ],
+    "t": 0.9
+   },
+   "note": "'And then, August 1945' (33.7-35.7) before the bombs."
+  },
+  {
+   "start": 36.1,
+   "end": 37.06,
+   "camera": {
+    "center": [
+     132,
+     34
+    ],
+    "zoom": 14,
+    "move": 0.1
+   },
+   "pins": [
+    {
+     "at": [
+      132.45,
+      34.39
+     ],
+     "label": "Hiroshima",
+     "icon": "bomb",
+     "t": 0.1,
+     "labelSide": "left",
+     "size": 0.95
+    },
+    {
+     "at": [
+      129.87,
+      32.75
+     ],
+     "label": "Nagasaki",
+     "icon": "bomb",
+     "t": 0.5,
+     "labelSide": "right",
+     "size": 0.95
+    }
+   ],
+   "note": "'two bombs' (36.1-36.8): Hiroshima then Nagasaki."
+  },
+  {
+   "start": 37.06,
+   "end": 38.5,
+   "camera": {
+    "center": [
+     125,
+     45
+    ],
+    "zoom": 9,
+    "move": 0.9
+   },
+   "routes": [
+    {
+     "from": [
+      131,
+      48.5
+     ],
+     "to": [
+      124,
+      43.5
+     ],
+     "kind": "attack",
+     "color": "#3C8D3C",
+     "t0": 0.1,
+     "t1": 0.9
+    },
+    {
+     "from": [
+      118,
+      50
+     ],
+     "to": [
+      122,
+      44.5
+     ],
+     "kind": "attack",
+     "color": "#3C8D3C",
+     "t0": 0.2,
+     "t1": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "id": "soviet",
+     "at": [
+      117.104,
+      46
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin",
+     "hold": "flag",
+     "holdFlag": "su",
+     "enter": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      123.4,
+      41.8
+     ],
+     "label": "Manchuria",
+     "icon": "city",
+     "t": 0.8,
+     "labelSide": "right",
+     "size": 0.9
+    }
+   ],
+   "note": "'a Soviet invasion' (37.06-37.96)."
+  },
+  {
+   "start": 38.5,
+   "end": 39.72,
+   "mode": "scene",
+   "env": "field",
+   "characters": [
+    {
+     "id": "japan",
+     "x": 0.27,
+     "y": 0.82,
+     "face": "right",
+     "pose": "give",
+     "expr": "sad",
+     "hold": "scroll",
+     "enter": 0.1,
+     "bubble": {
+      "text": "WE SURRENDER",
+      "t": 0.3,
+      "style": "cloud"
+     }
+    },
+    {
+     "id": "chiang",
+     "x": 0.73,
+     "y": 0.82,
+     "face": "left",
+     "pose": "idle",
+     "expr": "smug",
+     "enter": 0.3
+    }
+   ],
+   "note": "'Japan surrendered' (38.5-39.35)."
+  },
+  {
+   "start": 39.72,
+   "end": 42.6,
+   "camera": {
+    "center": [
+     108,
+     33
+    ],
+    "zoom": 5,
+    "move": 1.0
+   },
+   "callout": {
+    "text": "15 MILLION GONE",
+    "at": [
+     113,
+     36
+    ],
+    "t": 1.1
+   },
+   "props": [
+    {
+     "icon": "skull",
+     "at": [
+      112,
+      30.5
+     ],
+     "t": 1.2,
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "chiang",
+     "at": [
+      102,
+      37
+     ],
+     "face": "right",
+     "pose": "idle",
+     "expr": "sad",
+     "enter": 0.2
+    }
+   ],
+   "note": "'China survived, 15 million gone' (39.7-42.0): badge lands on '15 million' (40.9)."
+  },
+  {
+   "start": 42.6,
+   "end": 43.88,
+   "mode": "scene",
+   "env": "night",
+   "characters": [
+    {
+     "id": "chiang",
+     "x": 0.5,
+     "y": 0.8,
+     "face": "front",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0.1,
+     "poseAt": [
+      {
+       "t": 0.6,
+       "pose": "sad",
+       "expr": "sad"
+      }
+     ],
+     "bubble": {
+      "text": "VICTORY?",
+      "t": 0.3,
+      "style": "cloud"
+     }
+    }
+   ],
+   "note": "'Victory was hollow' (42.6-43.4)."
+  },
+  {
+   "start": 43.88,
+   "end": 45.24,
+   "camera": {
+    "center": [
+     108,
+     34
+    ],
+    "zoom": 4.5,
+    "move": 0.9
+   },
+   "routes": [
+    {
+     "from": [
+      109.5,
+      36.6
+     ],
+     "to": [
+      106.55,
+      29.56
+     ],
+     "kind": "attack",
+     "color": "#C92828",
+     "t0": 0.2,
+     "t1": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "id": "mao",
+     "at": [
+      118.611,
+      38
+     ],
+     "face": "left",
+     "pose": "fight",
+     "expr": "angry",
+     "hold": "sword",
+     "enter": 0.1
+    },
+    {
+     "id": "chiang",
+     "at": [
+      96.389,
+      33
+     ],
+     "face": "right",
+     "pose": "fight",
+     "expr": "angry",
+     "hold": "sword",
+     "enter": 0.2
+    }
+   ],
+   "props": [
+    {
+     "icon": "battle",
+     "at": [
+      107.5,
+      32
+     ],
+     "t": 0.9,
+     "size": 0.9
+    }
+   ],
+   "note": "'Civil war returned' (43.9-44.9)."
+  },
+  {
+   "start": 45.24,
+   "end": 46.44,
+   "camera": {
+    "center": [
+     108,
+     34
+    ],
+    "zoom": 3.6,
+    "move": 0.9
+   },
+   "callout": {
+    "text": "MAP CHANGED AGAIN",
+    "at": [
+     108,
+     34
+    ],
+    "t": 0.3
+   },
+   "characters": [
+    {
+     "id": "mao",
+     "at": [
+      120.037,
+      38
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   ],
+   "note": "'The map changed again' (45.2-46.2)."
+  }
+ ],
+ "words": [
+  {
+   "w": "1937,",
+   "start": 0.16,
+   "end": 1.2
+  },
+  {
+   "w": "Japan",
+   "start": 1.37,
+   "end": 1.71
+  },
+  {
+   "w": "had",
+   "start": 1.71,
+   "end": 1.96
+  },
+  {
+   "w": "an",
+   "start": 1.96,
+   "end": 2.15
+  },
+  {
+   "w": "empire,",
+   "start": 2.15,
+   "end": 2.59
+  },
+  {
+   "w": "China",
+   "start": 2.87,
+   "end": 3.12
+  },
+  {
+   "w": "had",
+   "start": 3.12,
+   "end": 3.31
+  },
+  {
+   "w": "almost",
+   "start": 3.31,
+   "end": 3.6
+  },
+  {
+   "w": "nothing.",
+   "start": 3.6,
+   "end": 3.96
+  },
+  {
+   "w": "Eight",
+   "start": 4.52,
+   "end": 4.75
+  },
+  {
+   "w": "years",
+   "start": 4.75,
+   "end": 4.98
+  },
+  {
+   "w": "later,",
+   "start": 4.98,
+   "end": 5.24
+  },
+  {
+   "w": "they",
+   "start": 5.51,
+   "end": 5.67
+  },
+  {
+   "w": "were",
+   "start": 5.67,
+   "end": 5.84
+  },
+  {
+   "w": "on",
+   "start": 5.84,
+   "end": 5.95
+  },
+  {
+   "w": "their",
+   "start": 5.95,
+   "end": 6.14
+  },
+  {
+   "w": "knees.",
+   "start": 6.14,
+   "end": 6.36
+  },
+  {
+   "w": "Japan",
+   "start": 7.06,
+   "end": 7.48
+  },
+  {
+   "w": "took",
+   "start": 7.48,
+   "end": 7.83
+  },
+  {
+   "w": "Manchuria",
+   "start": 7.83,
+   "end": 8.49
+  },
+  {
+   "w": "in",
+   "start": 8.49,
+   "end": 8.72
+  },
+  {
+   "w": "1931.",
+   "start": 8.72,
+   "end": 9.14
+  },
+  {
+   "w": "One",
+   "start": 9.66,
+   "end": 9.92
+  },
+  {
+   "w": "bridge",
+   "start": 9.92,
+   "end": 10.33
+  },
+  {
+   "w": "sparked",
+   "start": 10.33,
+   "end": 10.8
+  },
+  {
+   "w": "total",
+   "start": 10.8,
+   "end": 11.16
+  },
+  {
+   "w": "war.",
+   "start": 11.16,
+   "end": 11.47
+  },
+  {
+   "w": "Shanghai",
+   "start": 11.92,
+   "end": 12.41
+  },
+  {
+   "w": "burned,",
+   "start": 12.41,
+   "end": 12.85
+  },
+  {
+   "w": "Nanjing",
+   "start": 13.05,
+   "end": 13.54
+  },
+  {
+   "w": "fell,",
+   "start": 13.54,
+   "end": 13.92
+  },
+  {
+   "w": "200,000",
+   "start": 14.33,
+   "end": 14.86
+  },
+  {
+   "w": "killed",
+   "start": 14.86,
+   "end": 15.33
+  },
+  {
+   "w": "in",
+   "start": 15.33,
+   "end": 15.57
+  },
+  {
+   "w": "six",
+   "start": 15.57,
+   "end": 15.86
+  },
+  {
+   "w": "weeks.",
+   "start": 15.86,
+   "end": 16.33
+  },
+  {
+   "w": "The",
+   "start": 16.9,
+   "end": 17.08
+  },
+  {
+   "w": "world",
+   "start": 17.08,
+   "end": 17.32
+  },
+  {
+   "w": "looked",
+   "start": 17.32,
+   "end": 17.6
+  },
+  {
+   "w": "away.",
+   "start": 17.6,
+   "end": 17.85
+  },
+  {
+   "w": "China",
+   "start": 18.37,
+   "end": 18.66
+  },
+  {
+   "w": "traded",
+   "start": 18.66,
+   "end": 18.99
+  },
+  {
+   "w": "cities",
+   "start": 18.99,
+   "end": 19.32
+  },
+  {
+   "w": "for",
+   "start": 19.32,
+   "end": 19.53
+  },
+  {
+   "w": "time.",
+   "start": 19.53,
+   "end": 19.82
+  },
+  {
+   "w": "Retreat",
+   "start": 20.31,
+   "end": 20.72
+  },
+  {
+   "w": "to",
+   "start": 20.72,
+   "end": 20.9
+  },
+  {
+   "w": "Chongqing,",
+   "start": 20.9,
+   "end": 21.44
+  },
+  {
+   "w": "burn",
+   "start": 21.72,
+   "end": 21.99
+  },
+  {
+   "w": "the",
+   "start": 21.99,
+   "end": 22.21
+  },
+  {
+   "w": "roads,",
+   "start": 22.21,
+   "end": 22.56
+  },
+  {
+   "w": "break",
+   "start": 22.78,
+   "end": 23.05
+  },
+  {
+   "w": "the",
+   "start": 23.05,
+   "end": 23.24
+  },
+  {
+   "w": "dikes,",
+   "start": 23.24,
+   "end": 23.54
+  },
+  {
+   "w": "never",
+   "start": 23.88,
+   "end": 24.15
+  },
+  {
+   "w": "surrender.",
+   "start": 24.15,
+   "end": 24.61
+  },
+  {
+   "w": "Japan",
+   "start": 25.02,
+   "end": 25.3
+  },
+  {
+   "w": "took",
+   "start": 25.3,
+   "end": 25.54
+  },
+  {
+   "w": "the",
+   "start": 25.54,
+   "end": 25.74
+  },
+  {
+   "w": "coast,",
+   "start": 25.74,
+   "end": 26.06
+  },
+  {
+   "w": "China",
+   "start": 26.42,
+   "end": 26.66
+  },
+  {
+   "w": "kept",
+   "start": 26.66,
+   "end": 26.87
+  },
+  {
+   "w": "the",
+   "start": 26.87,
+   "end": 27.04
+  },
+  {
+   "w": "mountains.",
+   "start": 27.04,
+   "end": 27.45
+  },
+  {
+   "w": "Then",
+   "start": 27.96,
+   "end": 28.21
+  },
+  {
+   "w": "Pearl",
+   "start": 28.21,
+   "end": 28.5
+  },
+  {
+   "w": "Harbor.",
+   "start": 28.5,
+   "end": 28.88
+  },
+  {
+   "w": "In",
+   "start": 29.53,
+   "end": 29.78
+  },
+  {
+   "w": "1944,",
+   "start": 29.78,
+   "end": 30.22
+  },
+  {
+   "w": "Japan",
+   "start": 30.22,
+   "end": 30.65
+  },
+  {
+   "w": "reached",
+   "start": 30.65,
+   "end": 31.21
+  },
+  {
+   "w": "Chongqing.",
+   "start": 31.21,
+   "end": 31.96
+  },
+  {
+   "w": "The",
+   "start": 32.39,
+   "end": 32.58
+  },
+  {
+   "w": "city",
+   "start": 32.58,
+   "end": 32.81
+  },
+  {
+   "w": "held.",
+   "start": 32.81,
+   "end": 33.07
+  },
+  {
+   "w": "And",
+   "start": 33.73,
+   "end": 34.1
+  },
+  {
+   "w": "then,",
+   "start": 34.1,
+   "end": 34.61
+  },
+  {
+   "w": "August",
+   "start": 34.61,
+   "end": 35.2
+  },
+  {
+   "w": "1945,",
+   "start": 35.2,
+   "end": 35.71
+  },
+  {
+   "w": "two",
+   "start": 36.11,
+   "end": 36.38
+  },
+  {
+   "w": "bombs,",
+   "start": 36.38,
+   "end": 36.8
+  },
+  {
+   "w": "a",
+   "start": 37.06,
+   "end": 37.18
+  },
+  {
+   "w": "Soviet",
+   "start": 37.18,
+   "end": 37.51
+  },
+  {
+   "w": "invasion.",
+   "start": 37.51,
+   "end": 37.96
+  },
+  {
+   "w": "Japan",
+   "start": 38.5,
+   "end": 38.78
+  },
+  {
+   "w": "surrendered.",
+   "start": 38.78,
+   "end": 39.35
+  },
+  {
+   "w": "China",
+   "start": 39.72,
+   "end": 40.06
+  },
+  {
+   "w": "survived,",
+   "start": 40.06,
+   "end": 40.59
+  },
+  {
+   "w": "15",
+   "start": 40.9,
+   "end": 41.13
+  },
+  {
+   "w": "million",
+   "start": 41.13,
+   "end": 41.64
+  },
+  {
+   "w": "gone.",
+   "start": 41.64,
+   "end": 42.04
+  },
+  {
+   "w": "Victory",
+   "start": 42.6,
+   "end": 42.93
+  },
+  {
+   "w": "was",
+   "start": 42.93,
+   "end": 43.11
+  },
+  {
+   "w": "hollow.",
+   "start": 43.11,
+   "end": 43.44
+  },
+  {
+   "w": "Civil",
+   "start": 43.88,
+   "end": 44.18
+  },
+  {
+   "w": "war",
+   "start": 44.18,
+   "end": 44.4
+  },
+  {
+   "w": "returned.",
+   "start": 44.4,
+   "end": 44.88
+  },
+  {
+   "w": "The",
+   "start": 45.24,
+   "end": 45.43
+  },
+  {
+   "w": "map",
+   "start": 45.43,
+   "end": 45.61
+  },
+  {
+   "w": "changed",
+   "start": 45.61,
+   "end": 45.94
+  },
+  {
+   "w": "again.",
+   "start": 45.94,
+   "end": 46.24
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.1,
+   "file": "whoosh.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 0.4,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 2.9,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 4.4,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 5.7,
+   "file": "bounce.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 6.1,
+   "file": "rewind.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 7.0,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 7.7,
+   "file": "arrow.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 9.6,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 10.5,
+   "file": "clash.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 11.9,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 12.0,
+   "file": "boom.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 12.8,
+   "file": "arrow.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 13.95,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 14.4,
+   "file": "bell.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 16.9,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 17.4,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 18.37,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 18.6,
+   "file": "pop.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 18.9,
+   "file": "coins.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 20.3,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 20.6,
+   "file": "march.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 21.8,
+   "file": "boom.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 22.7,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 22.9,
+   "file": "waves.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 23.85,
+   "file": "whoosh.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 24.2,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 25.0,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 25.2,
+   "file": "march.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 26.4,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 26.6,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 27.95,
+   "file": "whoosh.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 28.35,
+   "file": "arrow.wav",
+   "gain": 0.8
+  },
+  {
+   "t": 28.85,
+   "file": "boom.wav",
+   "gain": 1.0
+  },
+  {
+   "t": 28.9,
+   "file": "clash.wav",
+   "gain": 0.7
+  },
+  {
+   "t": 29.05,
+   "file": "boom.wav",
+   "gain": 0.9
+  },
+  {
+   "t": 29.55,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 30.8,
+   "file": "arrow.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 32.4,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 32.8,
+   "file": "ding.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 33.1,
+   "file": "cheer.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 33.75,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 36.15,
+   "file": "boom.wav",
+   "gain": 0.7
+  },
+  {
+   "t": 36.55,
+   "file": "boom.wav",
+   "gain": 0.7
+  },
+  {
+   "t": 37.06,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 37.2,
+   "file": "arrow.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 37.4,
+   "file": "arrow.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 38.5,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 39.0,
+   "file": "paper.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 39.72,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 40.9,
+   "file": "bell.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 42.6,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 43.2,
+   "file": "sad_trombone.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 43.88,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 44.2,
+   "file": "arrow.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 44.8,
+   "file": "clash.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 45.24,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  }
+ ],
+ "showCaptions": true
+}
