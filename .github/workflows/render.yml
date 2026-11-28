@@ -30,7 +30,7 @@ jobs:
           mkdir -p public/basemap public/fonts public/flags public/sfx out
           node -e "const t=require('topojson-client'),l=require('world-atlas/land-50m.json');require('fs').writeFileSync('public/basemap/land.geojson',JSON.stringify(t.feature(l,l.objects.land)))"
           curl -fsL https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson -o public/basemap/borders.geojson
-          curl -fsL "https://raw.githubusercontent.com/google/fonts/main/ofl/gelasio/Gelasio[wght].ttf" -o public/fonts/Gelasio.ttf
+          curl -fsL "https://raw.githubusercontent.com/google/fonts/main/ofl/gelasio/Gelasio%5Bwght%5D.ttf" -o public/fonts/Gelasio.ttf
           curl -fsL "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf" -o public/fonts/Anton.ttf
           cp node_modules/flag-icons/flags/4x3/*.svg public/flags/
           cat > public/flags/roc.svg <<'EOF'
