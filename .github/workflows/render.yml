@@ -1,8 +1,7 @@
-      - name: Install
-        working-directory: build
-        run: |
-          sed -i 's/"@types\/d3-geo": "^3.1.6"/"@types\/d3-geo": "^3.1.0"/' package.json
-          npm install --no-audit --no-fund
+name: render-map-short
+on:
+  workflow_dispatch:
+jobs:
   render:
     runs-on: ubuntu-latest
     steps:
@@ -21,6 +20,7 @@
       - name: Install
         working-directory: build
         run: |
+          sed -i 's/"@types\/d3-geo": "^3.1.6"/"@types\/d3-geo": "^3.1.0"/' package.json
           npm install --no-audit --no-fund
           python3 -m pip install numpy scipy pillow
           npx remotion browser ensure
