@@ -1,0 +1,62 @@
+name: render-map-short
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Unpack project
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg unzip
+          mkdir pkg && unzip -q historical-map-*.zip -d pkg
+          cp -r pkg/*/starter-project build
+          cp story.json build/public/story.json
+          cp voice.mp3 build/public/voice.mp3
+      - name: Install
+        working-directory: build
+        run: |
+          npm install --no-audit --no-fund
+          python3 -m pip install numpy scipy pillow
+          npx remotion browser ensure
+      - name: Prepare assets
+        working-directory: build
+        run: |
+          mkdir -p public/basemap public/fonts public/flags public/sfx out
+          node -e "const t=require('topojson-client'),l=require('world-atlas/land-50m.json');require('fs').writeFileSync('public/basemap/land.geojson',JSON.stringify(t.feature(l,l.objects.land)))"
+          curl -fsL https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1938.geojson -o public/basemap/borders.geojson
+          curl -fsL "https://raw.githubusercontent.com/google/fonts/main/ofl/gelasio/Gelasio[wght].ttf" -o public/fonts/Gelasio.ttf
+          curl -fsL "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf" -o public/fonts/Anton.ttf
+          cp node_modules/flag-icons/flags/4x3/*.svg public/flags/
+          cat > public/flags/roc.svg <<'EOF'
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600"><rect width="900" height="600" fill="#CC1F2C"/><rect width="450" height="300" fill="#1F3A93"/><circle cx="225" cy="150" r="62" fill="#fff"/><circle cx="225" cy="150" r="50" fill="#1F3A93"/><circle cx="225" cy="150" r="46" fill="#fff"/></svg>
+          EOF
+          python3 scripts/make_sfx.py public/sfx
+          echo "=== CHINA ==="
+          python3 scripts/list_regions.py public/basemap/borders.geojson china
+          echo "=== JAPAN ==="
+          python3 scripts/list_regions.py public/basemap/borders.geojson japan
+          echo "=== MANCHU ==="
+          python3 scripts/list_regions.py public/basemap/borders.geojson manchu
+          echo "=== KOREA/TAIWAN ==="
+          python3 scripts/list_regions.py public/basemap/borders.geojson korea
+          python3 scripts/list_regions.py public/basemap/borders.geojson taiwan
+      - name: Cast sheet and storyboard
+        working-directory: build
+        run: |
+          npx remotion still src/index.ts CastSheet out/cast.png --log=error
+          python3 scripts/storyboard.py public/story.json out/storyboard
+      - name: Render video
+        working-directory: build
+        run: npx remotion render src/index.ts MapShort out/video.mp4 --concurrency=4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: map-short
+          path: |
+            build/out/video.mp4
+            build/out/cast.png
+            build/out/storyboard/**
