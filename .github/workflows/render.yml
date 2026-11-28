@@ -1,7 +1,8 @@
-name: render-map-short
-on:
-  workflow_dispatch:
-jobs:
+      - name: Install
+        working-directory: build
+        run: |
+          sed -i 's/"@types\/d3-geo": "^3.1.6"/"@types\/d3-geo": "^3.1.0"/' package.json
+          npm install --no-audit --no-fund
   render:
     runs-on: ubuntu-latest
     steps:
