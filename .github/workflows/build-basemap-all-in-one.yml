@@ -1,0 +1,173 @@
+name: build-basemap
+
+# ONE-FILE VERSION: the build script is embedded below, so this is the only file to add.
+# Put it at .github/workflows/build-basemap.yml, then Actions > build-basemap > Run workflow.
+# It builds public/basemap/borders.geojson from aourednik/historical-basemaps, checks it
+# against public/story.json, uploads it as an artifact and commits it to the repo.
+# Default year 1960 = the one period file that should have Japan + West Germany + USA + China.
+
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: 'historical-basemaps year (1945, 1960, 1994, 2000, 2010 ...)'
+        default: '1960'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  basemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build borders.geojson and check story highlights
+        id: build
+        continue-on-error: true
+        run: |
+          cat > /tmp/build_basemap.py <<'PYEOF'
+          #!/usr/bin/env python3
+          """Build public/basemap/borders.geojson for a map short (runs on GitHub Actions).
+
+          Downloads one period file from aourednik/historical-basemaps, keeps only the
+          properties the engine reads (NAME, SUBJECTO, PARTOF), writes a compact GeoJSON,
+          then checks that every highlight in story.json will match at least one region
+          (same rule as MapLayer.tsx: case-insensitive equality on NAME / SUBJECTO / PARTOF).
+
+          Usage:
+            python3 scripts/build_basemap.py                      # world_1960 -> public/basemap/borders.geojson
+            python3 scripts/build_basemap.py --year 2010
+            python3 scripts/build_basemap.py --source some_local.geojson   # offline / testing
+
+          Exit codes: 0 ok, 1 download or format problem, 2 file written but some highlights match nothing.
+          """
+          import argparse, difflib, json, os, sys, time, urllib.request
+
+          BASE = "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_{year}.geojson"
+          KEEP = ("NAME", "SUBJECTO", "PARTOF")
+
+
+          def fetch(url, tries=4):
+              last = None
+              for i in range(tries):
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent": "map-short-build"})
+                      with urllib.request.urlopen(req, timeout=120) as r:
+                          return r.read()
+                  except Exception as e:  # network hiccup on the runner: retry with backoff
+                      last = e
+                      time.sleep(2 * (i + 1))
+              raise RuntimeError(f"download failed after {tries} tries: {url}\n  {last}")
+
+
+          def round_coords(c, nd):
+              if isinstance(c, (int, float)):
+                  return round(c, nd)
+              return [round_coords(x, nd) for x in c]
+
+
+          def main():
+              ap = argparse.ArgumentParser()
+              ap.add_argument("--year", default="1960", help="historical-basemaps year, e.g. 1945, 1960, 1994, 2000, 2010")
+              ap.add_argument("--source", help="local GeoJSON file or full URL instead of the default download")
+              ap.add_argument("--story", default="public/story.json")
+              ap.add_argument("--out", default="public/basemap/borders.geojson")
+              ap.add_argument("--precision", type=int, default=4, help="decimal places kept in coordinates")
+              a = ap.parse_args()
+
+              src = a.source or BASE.format(year=a.year)
+              print("source:", src)
+              if os.path.exists(src):
+                  raw = open(src, "rb").read()
+              else:
+                  try:
+                      raw = fetch(src)
+                  except RuntimeError as e:
+                      print("ERROR:", e); return 1
+              try:
+                  data = json.loads(raw)
+              except Exception as e:
+                  print("ERROR: not valid JSON:", e); return 1
+              feats = data.get("features") if isinstance(data, dict) else None
+              if data.get("type") != "FeatureCollection" or not feats:
+                  print("ERROR: expected a non-empty FeatureCollection"); return 1
+
+              out_feats, dropped = [], 0
+              for f in feats:
+                  g = f.get("geometry")
+                  if not g or g.get("type") not in ("Polygon", "MultiPolygon"):
+                      dropped += 1
+                      continue
+                  p = f.get("properties") or {}
+                  out_feats.append({
+                      "type": "Feature",
+                      "properties": {k: (p.get(k) or "") for k in KEEP},
+                      "geometry": {"type": g["type"], "coordinates": round_coords(g["coordinates"], a.precision)},
+                  })
+              if not out_feats:
+                  print("ERROR: no polygon features left"); return 1
+
+              os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+              with open(a.out, "w") as fh:
+                  json.dump({"type": "FeatureCollection", "features": out_feats}, fh, separators=(",", ":"))
+              print(f"wrote {a.out}: {len(out_feats)} regions ({dropped} without polygon geometry skipped), {os.path.getsize(a.out)/1e6:.2f} MB")
+
+              # ---- check the story's highlights against the regions we just wrote ----
+              if not os.path.exists(a.story):
+                  print("(no story file found, skipping highlight check)"); return 0
+              story = json.load(open(a.story))
+              names = sorted({f["properties"]["NAME"] for f in out_feats if f["properties"]["NAME"]})
+              bad = 0
+              seen = set()
+              for bi, b in enumerate(story.get("beats", []), 1):
+                  for h in b.get("highlights") or []:
+                      key = (tuple(h["match"]), h.get("by", "NAME"))
+                      if key in seen:
+                          continue
+                      seen.add(key)
+                      field = h.get("by", "NAME")
+                      want = [m.lower() for m in h["match"]]
+                      hit = sorted({f["properties"][field] for f in out_feats if f["properties"][field].lower() in want})
+                      if hit:
+                          print(f"  ok   beat {bi:>2}  {field}={h['match'][0]!r} -> {hit}")
+                      else:
+                          bad += 1
+                          sug = []
+                          for m in h["match"]:
+                              token = m.split()[0].lower()
+                              sug += [n for n in names if token in n.lower()]
+                              sug += difflib.get_close_matches(m, names, n=3, cutoff=0.6)
+                          sug = list(dict.fromkeys(sug))[:8]
+                          print(f"  MISS beat {bi:>2}  {field}={h['match']} matches no region in this file. Closest names: {sug or 'none'}")
+              if bad:
+                  print(f"\n{bad} highlight(s) match nothing. Fix the `match` list in story.json (or try another --year); use scripts/list_regions.py to browse names.")
+                  return 2
+              print("all highlights match")
+              return 0
+
+
+          if __name__ == "__main__":
+              sys.exit(main())
+          PYEOF
+          python3 /tmp/build_basemap.py --year "${{ inputs.year }}" --story public/story.json --out public/basemap/borders.geojson
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('public/basemap/borders.geojson') != ''
+        with:
+          name: borders-geojson
+          path: public/basemap/borders.geojson
+      - name: Commit borders.geojson
+        if: steps.build.outcome == 'success'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add public/basemap/borders.geojson
+          git diff --cached --quiet || (git commit -m "Add period borders (world_${{ inputs.year }})" && git push)
+      - name: Fail if a highlight matched nothing
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "Build step failed: see its log for the MISS lines and closest names."
+          exit 1
