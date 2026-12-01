@@ -1,0 +1,2919 @@
+{
+ "title": "How Japan Went From Ruins to the World's #2 Economy",
+ "fps": 30,
+ "durationSec": 84.28,
+ "voice": "voice.mp3",
+ "basemap": "basemap/borders.geojson",
+ "cast": {
+  "worker": {
+   "name": "Japan",
+   "costume": {
+    "coat": "#2b2b2b",
+    "vest": "#f1ead6",
+    "hat": "none",
+    "hair": "short",
+    "hairColor": "#1a1a1a",
+    "collar": "tie"
+   }
+  },
+  "engineer": {
+   "name": "Engineer",
+   "costume": {
+    "coat": "#8a7a52",
+    "hat": "cap",
+    "hatColor": "#4a5568",
+    "hair": "short",
+    "hairColor": "#1a1a1a"
+   }
+  },
+  "friend": {
+   "name": "Friend",
+   "costume": {
+    "coat": "#3a5a8a",
+    "hair": "short",
+    "hairColor": "#1a1a1a",
+    "collar": "tie"
+   }
+  },
+  "german": {
+   "name": "West Germany",
+   "costume": {
+    "coat": "#4A4A4A",
+    "vest": "#f1ead6",
+    "hair": "short",
+    "hairColor": "#c8a45a",
+    "collar": "tie"
+   }
+  },
+  "american": {
+   "name": "USA",
+   "costume": {
+    "coat": "#1f3a8a",
+    "vest": "#f1ead6",
+    "hat": "tophat",
+    "collar": "tie"
+   }
+  },
+  "chinese": {
+   "name": "China",
+   "costume": {
+    "coat": "#2F6FD0",
+    "hat": "cap",
+    "hatColor": "#1f4fa0",
+    "hair": "short",
+    "hairColor": "#1a1a1a"
+   }
+  }
+ },
+ "beats": [
+  {
+   "start": 0,
+   "end": 3.2,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 12,
+    "move": 0.01,
+    "drift": 0.04
+   },
+   "note": "Cold open: Japan defeated, cities burn (1945 context)",
+   "highlights": [
+    {
+     "match": [
+      "Japan"
+     ],
+     "by": "NAME",
+     "fill": "#C92828",
+     "t": 0.3,
+     "label": "Japan",
+     "flag": "jp",
+     "labelAt": [
+      143.5,
+      33.6
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "sad",
+     "expr": "sad",
+     "enter": 0.2
+    }
+   ],
+   "props": [
+    {
+     "icon": "fire",
+     "at": [
+      139.7,
+      35.7
+     ],
+     "t": 1.6,
+     "size": 0.7
+    },
+    {
+     "icon": "fire",
+     "at": [
+      135.5,
+      34.7
+     ],
+     "t": 2.0,
+     "size": 0.7
+    },
+    {
+     "icon": "fire",
+     "at": [
+      132.5,
+      34.4
+     ],
+     "t": 2.4,
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "start": 3.2,
+   "end": 7.6,
+   "mode": "map",
+   "camera": {
+    "center": [
+     135,
+     34
+    ],
+    "zoom": 5,
+    "move": 1.1,
+    "drift": 0.04
+   },
+   "note": "Zoom out: Japan = 2nd biggest economy",
+   "callout": {
+    "text": "#2 ECONOMY",
+    "at": [
+     150,
+     44
+    ],
+    "t": 2.4
+   },
+   "props": [
+    {
+     "icon": "crown",
+     "at": [
+      138.5,
+      40
+     ],
+     "t": 2.1,
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      132,
+      40.5
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 7.6,
+   "end": 11.0,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 8,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "rewind": true,
+   "note": "'Let's start from the beginning' -> rewind flash",
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.2,
+      38.2
+     ],
+     "face": "right",
+     "pose": "point",
+     "expr": "smile",
+     "enter": 0
+    }
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 15.4,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 14,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "year": "1945",
+   "note": "1945: Japan defeated, cities in ruins",
+   "highlights": [
+    {
+     "match": [
+      "Japan"
+     ],
+     "by": "NAME",
+     "fill": "#7a7a7a",
+     "t": 1.2,
+     "label": "Japan",
+     "flag": "jp",
+     "labelAt": [
+      143.5,
+      33.6
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "sad",
+     "expr": "sad",
+     "enter": 0.3
+    }
+   ],
+   "props": [
+    {
+     "icon": "fire",
+     "at": [
+      139.7,
+      35.7
+     ],
+     "t": 1.9,
+     "size": 0.7
+    },
+    {
+     "icon": "fire",
+     "at": [
+      135.5,
+      34.7
+     ],
+     "t": 2.4,
+     "size": 0.7
+    },
+    {
+     "icon": "bomb",
+     "at": [
+      136.9,
+      35.2
+     ],
+     "t": 3.1,
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "start": 15.4,
+   "end": 19.8,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 14,
+    "move": 0.6,
+    "drift": 0.04
+   },
+   "note": "No oil, coal or iron of its own",
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "shrug",
+     "expr": "worried",
+     "enter": 0
+    }
+   ],
+   "props": [
+    {
+     "icon": "barrel",
+     "at": [
+      148,
+      38
+     ],
+     "t": 0.9,
+     "size": 0.8,
+     "label": "OIL"
+    },
+    {
+     "icon": "cross",
+     "at": [
+      149.6,
+      38
+     ],
+     "t": 1.25,
+     "size": 0.6
+    },
+    {
+     "icon": "mountain",
+     "at": [
+      148,
+      35
+     ],
+     "t": 1.9,
+     "size": 0.8,
+     "label": "COAL"
+    },
+    {
+     "icon": "cross",
+     "at": [
+      149.6,
+      35
+     ],
+     "t": 2.25,
+     "size": 0.6
+    },
+    {
+     "icon": "mountain",
+     "at": [
+      148,
+      32
+     ],
+     "t": 2.9,
+     "size": 0.8,
+     "label": "IRON"
+    },
+    {
+     "icon": "cross",
+     "at": [
+      149.6,
+      32
+     ],
+     "t": 3.25,
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "start": 19.8,
+   "end": 25.4,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139.7,
+     35.7
+    ],
+    "zoom": 30,
+    "move": 1.0,
+    "drift": 0.04
+   },
+   "note": "Young engineer opens radio repair shop in bombed department store",
+   "pins": [
+    {
+     "at": [
+      139.7,
+      35.7
+     ],
+     "label": "Tokyo",
+     "icon": "capital",
+     "t": 0.3,
+     "labelSide": "bottom"
+    }
+   ],
+   "characters": [
+    {
+     "id": "engineer",
+     "at": [
+      139.45,
+      35.55
+     ],
+     "face": "right",
+     "pose": "wave",
+     "expr": "smile",
+     "enter": 0.4
+    }
+   ],
+   "props": [
+    {
+     "icon": "city",
+     "at": [
+      139.95,
+      35.8
+     ],
+     "t": 3.6,
+     "size": 0.8
+    },
+    {
+     "icon": "fire",
+     "at": [
+      140.1,
+      35.8
+     ],
+     "t": 4.1,
+     "size": 0.5
+    }
+   ],
+   "callout": {
+    "text": "RADIO REPAIR SHOP",
+    "at": [
+     139.7,
+     36.45
+    ],
+    "t": 2.6
+   }
+  },
+  {
+   "start": 25.4,
+   "end": 29.0,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139.7,
+     35.7
+    ],
+    "zoom": 30,
+    "move": 0.4,
+    "drift": 0.04
+   },
+   "note": "A friend joins; the shop becomes Sony",
+   "characters": [
+    {
+     "id": "engineer",
+     "at": [
+      139.45,
+      35.55
+     ],
+     "face": "right",
+     "pose": "idle",
+     "expr": "smile",
+     "enter": 0
+    },
+    {
+     "id": "friend",
+     "at": [
+      140.1,
+      35.5
+     ],
+     "face": "left",
+     "pose": "wave",
+     "expr": "grin",
+     "enter": 0.5,
+     "moveTo": [
+      139.75,
+      35.5
+     ],
+     "moveStart": 0.6,
+     "moveEnd": 1.4
+    }
+   ],
+   "callout": {
+    "text": "SONY",
+    "at": [
+     139.7,
+     36.45
+    ],
+    "t": 2.5
+   }
+  },
+  {
+   "start": 29.0,
+   "end": 32.2,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 14,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "note": "Plan: no wealth underground, so build things",
+   "highlights": [
+    {
+     "match": [
+      "Japan"
+     ],
+     "by": "NAME",
+     "fill": "#C92828",
+     "t": 0.1,
+     "label": "Japan",
+     "flag": "jp",
+     "labelAt": [
+      143.5,
+      33.6
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "think",
+     "expr": "smile",
+     "enter": 0,
+     "poseAt": [
+      {
+       "t": 1.9,
+       "pose": "shrug",
+       "expr": "worried"
+      }
+     ],
+     "bubble": {
+      "text": "PLAN",
+      "t": 0.4,
+      "style": "cloud"
+     }
+    }
+   ],
+   "props": [
+    {
+     "icon": "mountain",
+     "at": [
+      148,
+      36
+     ],
+     "t": 1.9,
+     "size": 0.8
+    },
+    {
+     "icon": "cross",
+     "at": [
+      149.6,
+      36
+     ],
+     "t": 2.3,
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "start": 32.2,
+   "end": 35.4,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 10,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "note": "Factories go up, products to sell",
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.2,
+      38.3
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0
+    }
+   ],
+   "props": [
+    {
+     "icon": "city",
+     "at": [
+      139.7,
+      35.7
+     ],
+     "t": 0.4,
+     "size": 0.8
+    },
+    {
+     "icon": "city",
+     "at": [
+      136.9,
+      35.2
+     ],
+     "t": 0.9,
+     "size": 0.8
+    },
+    {
+     "icon": "city",
+     "at": [
+      135.5,
+      34.7
+     ],
+     "t": 1.4,
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "start": 35.4,
+   "end": 36.3,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 12,
+    "move": 0.3,
+    "drift": 0.04
+   },
+   "note": "Product list: RADIOS",
+   "callout": {
+    "text": "RADIOS",
+    "at": [
+     142,
+     40.8
+    ],
+    "t": 0.2
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.4,
+      37.6
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 36.3,
+   "end": 37.1,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 12,
+    "move": 0.3,
+    "drift": 0.04
+   },
+   "note": "Product list: CAMERAS",
+   "callout": {
+    "text": "CAMERAS",
+    "at": [
+     142,
+     40.8
+    ],
+    "t": 0.15
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.4,
+      37.6
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 37.1,
+   "end": 37.9,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 12,
+    "move": 0.3,
+    "drift": 0.04
+   },
+   "note": "Product list: CARS",
+   "callout": {
+    "text": "CARS",
+    "at": [
+     142,
+     40.8
+    ],
+    "t": 0.1
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.4,
+      37.6
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 37.9,
+   "end": 39.0,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 12,
+    "move": 0.3,
+    "drift": 0.04
+   },
+   "note": "Product list: SHIPS",
+   "callout": {
+    "text": "SHIPS",
+    "at": [
+     142,
+     40.8
+    ],
+    "t": 0.05
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.4,
+      37.6
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 39.0,
+   "end": 42.4,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 12,
+    "move": 0.7,
+    "drift": 0.04
+   },
+   "note": "Better products, low prices",
+   "callout": {
+    "text": "BETTER + CHEAPER",
+    "at": [
+     144,
+     41
+    ],
+    "t": 0.3
+   },
+   "props": [
+    {
+     "icon": "check",
+     "at": [
+      148,
+      37.5
+     ],
+     "t": 0.9,
+     "size": 0.7
+    },
+    {
+     "icon": "coins",
+     "at": [
+      148,
+      34
+     ],
+     "t": 2.0,
+     "size": 0.7,
+     "count": 3
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.4,
+      37.6
+     ],
+     "face": "right",
+     "pose": "idle",
+     "expr": "smile",
+     "enter": 0
+    }
+   ]
+  },
+  {
+   "start": 42.4,
+   "end": 47.1,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139.7,
+     35.7
+    ],
+    "zoom": 18,
+    "move": 0.8,
+    "drift": 0.04
+   },
+   "year": "1960s",
+   "note": "1960s: ~10% growth a year on average",
+   "props": [
+    {
+     "icon": "coins",
+     "at": [
+      139.7,
+      35.9
+     ],
+     "t": 1.2,
+     "size": 0.9,
+     "count": 6
+    },
+    {
+     "icon": "moneybag",
+     "at": [
+      141.2,
+      35.4
+     ],
+     "t": 2.2,
+     "size": 0.9
+    }
+   ],
+   "callout": {
+    "text": "~10% PER YEAR",
+    "at": [
+     139.7,
+     38.2
+    ],
+    "t": 2.1
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      137.3,
+      35.3
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 47.1,
+   "end": 49.2,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 14,
+    "move": 0.6,
+    "drift": 0.04
+   },
+   "note": "Factories never stop",
+   "props": [
+    {
+     "icon": "city",
+     "at": [
+      139.7,
+      35.7
+     ],
+     "t": 0.2,
+     "size": 0.8
+    },
+    {
+     "icon": "city",
+     "at": [
+      136.9,
+      35.2
+     ],
+     "t": 0.5,
+     "size": 0.8
+    },
+    {
+     "icon": "city",
+     "at": [
+      135.5,
+      34.7
+     ],
+     "t": 0.8,
+     "size": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "smile",
+     "enter": 0
+    }
+   ]
+  },
+  {
+   "start": 49.2,
+   "end": 52.2,
+   "mode": "map",
+   "camera": {
+    "center": [
+     72,
+     40
+    ],
+    "zoom": 2.4,
+    "move": 1.0,
+    "drift": 0.04
+   },
+   "year": "1968",
+   "note": "1968: Japan passes West Germany",
+   "highlights": [
+    {
+     "match": [
+      "West Germany",
+      "Germany, West",
+      "Germany (West)",
+      "Federal Republic of Germany"
+     ],
+     "by": "NAME",
+     "fill": "#4A4A4A",
+     "t": 1.4,
+     "label": "West Germany",
+     "flag": "de",
+     "labelAt": [
+      10,
+      46
+     ]
+    }
+   ],
+   "callout": {
+    "text": "#2 IN THE WORLD",
+    "at": [
+     75,
+     58
+    ],
+    "t": 1.6
+   },
+   "routes": [
+    {
+     "from": [
+      138,
+      38
+     ],
+     "to": [
+      12,
+      49
+     ],
+     "kind": "line",
+     "t0": 1.3,
+     "t1": 2.7,
+     "color": "#C92828"
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      128,
+      44
+     ],
+     "face": "left",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0
+    },
+    {
+     "id": "german",
+     "at": [
+      15,
+      52.5
+     ],
+     "face": "right",
+     "pose": "shock",
+     "expr": "jawdrop",
+     "enter": 1.2
+    }
+   ]
+  },
+  {
+   "start": 52.2,
+   "end": 54.5,
+   "mode": "map",
+   "camera": {
+    "center": [
+     -97,
+     39
+    ],
+    "zoom": 5,
+    "move": 1.0,
+    "drift": 0.04
+   },
+   "note": "Only the United States is bigger",
+   "highlights": [
+    {
+     "match": [
+      "United States of America",
+      "United States",
+      "USA"
+     ],
+     "by": "NAME",
+     "fill": "#2A95A8",
+     "t": 0.9,
+     "label": "USA",
+     "flag": "us",
+     "labelAt": [
+      -98,
+      33
+     ]
+    }
+   ],
+   "callout": {
+    "text": "#1",
+    "at": [
+     -98,
+     47
+    ],
+    "t": 0.8
+   },
+   "characters": [
+    {
+     "id": "american",
+     "at": [
+      -100,
+      41
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "smug",
+     "enter": 1.0
+    }
+   ]
+  },
+  {
+   "start": 54.5,
+   "end": 56.6,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 14,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "note": "Success has a price",
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "idle",
+     "expr": "worried",
+     "enter": 0
+    }
+   ],
+   "props": [
+    {
+     "icon": "exclaim",
+     "at": [
+      148,
+      38
+     ],
+     "t": 0.5,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "start": 56.6,
+   "end": 64.0,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139.7,
+     35.7
+    ],
+    "zoom": 20,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "year": "1980s",
+   "note": "1980s: money floods into land and stocks",
+   "props": [
+    {
+     "icon": "coins",
+     "at": [
+      139.7,
+      35.9
+     ],
+     "t": 0.8,
+     "size": 0.9,
+     "count": 8
+    },
+    {
+     "icon": "moneybag",
+     "at": [
+      141.4,
+      35.4
+     ],
+     "t": 1.8,
+     "size": 0.9
+    },
+    {
+     "icon": "city",
+     "at": [
+      138.2,
+      35.4
+     ],
+     "t": 2.6,
+     "size": 0.9
+    }
+   ],
+   "callout": {
+    "text": "PRICES SOAR",
+    "at": [
+     139.7,
+     38.5
+    ],
+    "t": 4.0
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      137.0,
+      35.3
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "smug",
+     "enter": 0,
+     "hold": "briefcase"
+    }
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 67.9,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139.7,
+     35.7
+    ],
+    "zoom": 20,
+    "move": 0.8,
+    "drift": 0.04
+   },
+   "year": "1990s",
+   "note": "Early 1990s: bubble bursts",
+   "props": [
+    {
+     "icon": "bomb",
+     "at": [
+      139.7,
+      35.9
+     ],
+     "t": 2.4,
+     "size": 1.0
+    }
+   ],
+   "callout": {
+    "text": "BUBBLE BURST",
+    "at": [
+     139.7,
+     38.5
+    ],
+    "t": 2.2
+   },
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      137.0,
+      35.3
+     ],
+     "face": "right",
+     "pose": "shock",
+     "expr": "jawdrop",
+     "enter": 0,
+     "poseAt": [
+      {
+       "t": 2.4,
+       "pose": "sad",
+       "expr": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 67.9,
+   "end": 71.0,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 14,
+    "move": 0.9,
+    "drift": 0.04
+   },
+   "note": "Growth slows for years",
+   "callout": {
+    "text": "GROWTH SLOWS",
+    "at": [
+     144,
+     41
+    ],
+    "t": 0.4
+   },
+   "props": [
+    {
+     "icon": "question",
+     "at": [
+      148,
+      37
+     ],
+     "t": 2.4,
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.8,
+      37.8
+     ],
+     "face": "right",
+     "pose": "sad",
+     "expr": "sad",
+     "enter": 0
+    }
+   ]
+  },
+  {
+   "start": 71.0,
+   "end": 76.5,
+   "mode": "map",
+   "camera": {
+    "center": [
+     115,
+     36
+    ],
+    "zoom": 5,
+    "move": 1.1,
+    "drift": 0.04
+   },
+   "year": "2010",
+   "note": "2010: China passes Japan",
+   "highlights": [
+    {
+     "match": [
+      "China",
+      "People's Republic of China",
+      "Peoples Republic of China"
+     ],
+     "by": "NAME",
+     "fill": "#2F6FD0",
+     "t": 3.4,
+     "label": "China",
+     "flag": "cn",
+     "labelAt": [
+      104,
+      31
+     ]
+    }
+   ],
+   "callout": {
+    "text": "CHINA #2",
+    "at": [
+     104,
+     46
+    ],
+    "t": 3.7
+   },
+   "routes": [
+    {
+     "from": [
+      104,
+      36
+     ],
+     "to": [
+      136,
+      37
+     ],
+     "kind": "line",
+     "t0": 1.0,
+     "t1": 3.0,
+     "color": "#2F6FD0"
+    }
+   ],
+   "characters": [
+    {
+     "id": "chinese",
+     "at": [
+      100,
+      41
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 3.6
+    },
+    {
+     "id": "worker",
+     "at": [
+      137,
+      43
+     ],
+     "face": "left",
+     "pose": "sad",
+     "expr": "worried",
+     "enter": 0
+    }
+   ],
+   "props": [
+    {
+     "icon": "crown",
+     "at": [
+      104,
+      38.5
+     ],
+     "t": 4.0,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "start": 76.5,
+   "end": 82.0,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139,
+     36.5
+    ],
+    "zoom": 10,
+    "move": 1.0,
+    "drift": 0.04
+   },
+   "note": "Held second place for 42 years (1968-2010)",
+   "callout": {
+    "text": "#2 FOR 42 YEARS",
+    "at": [
+     143,
+     41.5
+    ],
+    "t": 3.4
+   },
+   "props": [
+    {
+     "icon": "crown",
+     "at": [
+      138.5,
+      40.5
+     ],
+     "t": 2.2,
+     "size": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "worker",
+     "at": [
+      133.2,
+      38.3
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0,
+     "hold": "moneybag"
+    }
+   ]
+  },
+  {
+   "start": 82.0,
+   "end": 84.28,
+   "mode": "map",
+   "camera": {
+    "center": [
+     139.7,
+     35.7
+    ],
+    "zoom": 30,
+    "move": 1.0,
+    "drift": 0.04
+   },
+   "note": "Back to the radio repair shop",
+   "props": [
+    {
+     "icon": "city",
+     "at": [
+      139.95,
+      35.8
+     ],
+     "t": 0.2,
+     "size": 0.8
+    }
+   ],
+   "callout": {
+    "text": "RADIO REPAIR SHOP",
+    "at": [
+     139.7,
+     36.45
+    ],
+    "t": 0.6
+   },
+   "characters": [
+    {
+     "id": "engineer",
+     "at": [
+      139.45,
+      35.55
+     ],
+     "face": "right",
+     "pose": "cheer",
+     "expr": "grin",
+     "enter": 0.2
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Japan",
+   "start": 0.15,
+   "end": 0.54
+  },
+  {
+   "w": "lost",
+   "start": 0.54,
+   "end": 0.73
+  },
+  {
+   "w": "a",
+   "start": 0.73,
+   "end": 0.93
+  },
+  {
+   "w": "war.",
+   "start": 0.93,
+   "end": 1.12
+  },
+  {
+   "w": "It",
+   "start": 1.57,
+   "end": 1.82
+  },
+  {
+   "w": "lost",
+   "start": 1.82,
+   "end": 2.06
+  },
+  {
+   "w": "its",
+   "start": 2.06,
+   "end": 2.31
+  },
+  {
+   "w": "cities.",
+   "start": 2.31,
+   "end": 2.55
+  },
+  {
+   "w": "And",
+   "start": 3.25,
+   "end": 3.4
+  },
+  {
+   "w": "23",
+   "start": 3.4,
+   "end": 4.01
+  },
+  {
+   "w": "years",
+   "start": 4.01,
+   "end": 4.16
+  },
+  {
+   "w": "later,",
+   "start": 4.16,
+   "end": 4.51
+  },
+  {
+   "w": "it",
+   "start": 4.54,
+   "end": 4.69
+  },
+  {
+   "w": "had",
+   "start": 4.69,
+   "end": 4.85
+  },
+  {
+   "w": "the",
+   "start": 4.85,
+   "end": 5.0
+  },
+  {
+   "w": "second",
+   "start": 5.0,
+   "end": 5.3
+  },
+  {
+   "w": "biggest",
+   "start": 5.3,
+   "end": 5.61
+  },
+  {
+   "w": "economy",
+   "start": 5.61,
+   "end": 6.22
+  },
+  {
+   "w": "on",
+   "start": 6.22,
+   "end": 6.37
+  },
+  {
+   "w": "Earth.",
+   "start": 6.37,
+   "end": 6.52
+  },
+  {
+   "w": "But",
+   "start": 7.67,
+   "end": 8.01
+  },
+  {
+   "w": "let's",
+   "start": 8.01,
+   "end": 8.36
+  },
+  {
+   "w": "start",
+   "start": 8.36,
+   "end": 8.7
+  },
+  {
+   "w": "from",
+   "start": 9.17,
+   "end": 9.36
+  },
+  {
+   "w": "the",
+   "start": 9.36,
+   "end": 9.56
+  },
+  {
+   "w": "beginning.",
+   "start": 9.56,
+   "end": 10.14
+  },
+  {
+   "w": "1945.",
+   "start": 11.01,
+   "end": 11.91
+  },
+  {
+   "w": "Japan",
+   "start": 12.2,
+   "end": 12.55
+  },
+  {
+   "w": "is",
+   "start": 12.55,
+   "end": 12.72
+  },
+  {
+   "w": "beaten.",
+   "start": 12.72,
+   "end": 13.06
+  },
+  {
+   "w": "Its",
+   "start": 13.06,
+   "end": 13.24
+  },
+  {
+   "w": "cities",
+   "start": 13.24,
+   "end": 13.41
+  },
+  {
+   "w": "are",
+   "start": 13.41,
+   "end": 13.58
+  },
+  {
+   "w": "ash.",
+   "start": 13.58,
+   "end": 13.75
+  },
+  {
+   "w": "Its",
+   "start": 13.75,
+   "end": 13.93
+  },
+  {
+   "w": "factories",
+   "start": 13.93,
+   "end": 14.27
+  },
+  {
+   "w": "are",
+   "start": 14.27,
+   "end": 14.44
+  },
+  {
+   "w": "wrecked.",
+   "start": 14.44,
+   "end": 14.79
+  },
+  {
+   "w": "And",
+   "start": 15.54,
+   "end": 15.7
+  },
+  {
+   "w": "it",
+   "start": 15.7,
+   "end": 15.85
+  },
+  {
+   "w": "has",
+   "start": 15.85,
+   "end": 16.01
+  },
+  {
+   "w": "almost",
+   "start": 16.01,
+   "end": 16.33
+  },
+  {
+   "w": "no",
+   "start": 16.33,
+   "end": 16.48
+  },
+  {
+   "w": "oil,",
+   "start": 16.48,
+   "end": 16.69
+  },
+  {
+   "w": "no",
+   "start": 16.94,
+   "end": 17.2
+  },
+  {
+   "w": "coal,",
+   "start": 17.2,
+   "end": 17.56
+  },
+  {
+   "w": "and",
+   "start": 17.78,
+   "end": 17.93
+  },
+  {
+   "w": "no",
+   "start": 17.93,
+   "end": 18.09
+  },
+  {
+   "w": "iron",
+   "start": 18.09,
+   "end": 18.4
+  },
+  {
+   "w": "of",
+   "start": 18.4,
+   "end": 18.55
+  },
+  {
+   "w": "its",
+   "start": 18.55,
+   "end": 18.71
+  },
+  {
+   "w": "own.",
+   "start": 18.71,
+   "end": 18.86
+  },
+  {
+   "w": "In",
+   "start": 19.92,
+   "end": 20.1
+  },
+  {
+   "w": "Tokyo,",
+   "start": 20.1,
+   "end": 20.54
+  },
+  {
+   "w": "a",
+   "start": 20.57,
+   "end": 20.75
+  },
+  {
+   "w": "young",
+   "start": 20.75,
+   "end": 20.93
+  },
+  {
+   "w": "engineer",
+   "start": 20.93,
+   "end": 21.49
+  },
+  {
+   "w": "opens",
+   "start": 21.49,
+   "end": 21.86
+  },
+  {
+   "w": "a",
+   "start": 21.86,
+   "end": 22.04
+  },
+  {
+   "w": "tiny",
+   "start": 22.04,
+   "end": 22.41
+  },
+  {
+   "w": "radio",
+   "start": 22.41,
+   "end": 22.78
+  },
+  {
+   "w": "repair",
+   "start": 22.78,
+   "end": 23.15
+  },
+  {
+   "w": "shop",
+   "start": 23.15,
+   "end": 23.33
+  },
+  {
+   "w": "inside",
+   "start": 23.54,
+   "end": 23.85
+  },
+  {
+   "w": "a",
+   "start": 23.85,
+   "end": 24.01
+  },
+  {
+   "w": "bombed-out",
+   "start": 24.01,
+   "end": 24.48
+  },
+  {
+   "w": "department",
+   "start": 24.48,
+   "end": 24.94
+  },
+  {
+   "w": "store.",
+   "start": 24.94,
+   "end": 25.1
+  },
+  {
+   "w": "A",
+   "start": 25.56,
+   "end": 25.75
+  },
+  {
+   "w": "friend",
+   "start": 25.75,
+   "end": 25.94
+  },
+  {
+   "w": "joins",
+   "start": 25.94,
+   "end": 26.13
+  },
+  {
+   "w": "him.",
+   "start": 26.13,
+   "end": 26.32
+  },
+  {
+   "w": "That",
+   "start": 26.68,
+   "end": 26.85
+  },
+  {
+   "w": "little",
+   "start": 26.85,
+   "end": 27.2
+  },
+  {
+   "w": "shop",
+   "start": 27.2,
+   "end": 27.37
+  },
+  {
+   "w": "will",
+   "start": 27.37,
+   "end": 27.55
+  },
+  {
+   "w": "become",
+   "start": 27.55,
+   "end": 27.89
+  },
+  {
+   "w": "Sony.",
+   "start": 27.89,
+   "end": 28.24
+  },
+  {
+   "w": "So",
+   "start": 29.22,
+   "end": 29.4
+  },
+  {
+   "w": "Japan",
+   "start": 29.4,
+   "end": 29.75
+  },
+  {
+   "w": "makes",
+   "start": 29.75,
+   "end": 29.93
+  },
+  {
+   "w": "a",
+   "start": 29.93,
+   "end": 30.11
+  },
+  {
+   "w": "plan.",
+   "start": 30.11,
+   "end": 30.29
+  },
+  {
+   "w": "It",
+   "start": 30.57,
+   "end": 30.73
+  },
+  {
+   "w": "can't",
+   "start": 30.73,
+   "end": 30.89
+  },
+  {
+   "w": "dig",
+   "start": 30.89,
+   "end": 31.05
+  },
+  {
+   "w": "its",
+   "start": 31.05,
+   "end": 31.21
+  },
+  {
+   "w": "wealth",
+   "start": 31.21,
+   "end": 31.37
+  },
+  {
+   "w": "out",
+   "start": 31.37,
+   "end": 31.53
+  },
+  {
+   "w": "of",
+   "start": 31.53,
+   "end": 31.69
+  },
+  {
+   "w": "the",
+   "start": 31.69,
+   "end": 31.85
+  },
+  {
+   "w": "ground,",
+   "start": 31.85,
+   "end": 32.06
+  },
+  {
+   "w": "so",
+   "start": 32.4,
+   "end": 32.61
+  },
+  {
+   "w": "it",
+   "start": 32.61,
+   "end": 32.83
+  },
+  {
+   "w": "will",
+   "start": 32.83,
+   "end": 33.04
+  },
+  {
+   "w": "build",
+   "start": 33.04,
+   "end": 33.26
+  },
+  {
+   "w": "things.",
+   "start": 33.26,
+   "end": 33.47
+  },
+  {
+   "w": "And",
+   "start": 33.8,
+   "end": 33.96
+  },
+  {
+   "w": "sell",
+   "start": 33.96,
+   "end": 34.12
+  },
+  {
+   "w": "them",
+   "start": 34.12,
+   "end": 34.28
+  },
+  {
+   "w": "to",
+   "start": 34.28,
+   "end": 34.45
+  },
+  {
+   "w": "everyone.",
+   "start": 34.45,
+   "end": 34.93
+  },
+  {
+   "w": "Radios.",
+   "start": 35.59,
+   "end": 36.18
+  },
+  {
+   "w": "Cameras.",
+   "start": 36.44,
+   "end": 36.97
+  },
+  {
+   "w": "Cars.",
+   "start": 37.19,
+   "end": 37.71
+  },
+  {
+   "w": "Ships.",
+   "start": 37.95,
+   "end": 38.45
+  },
+  {
+   "w": "The",
+   "start": 39.01,
+   "end": 39.17
+  },
+  {
+   "w": "products",
+   "start": 39.17,
+   "end": 39.49
+  },
+  {
+   "w": "keep",
+   "start": 39.49,
+   "end": 39.65
+  },
+  {
+   "w": "getting",
+   "start": 39.65,
+   "end": 39.98
+  },
+  {
+   "w": "better,",
+   "start": 39.98,
+   "end": 40.35
+  },
+  {
+   "w": "and",
+   "start": 40.59,
+   "end": 40.76
+  },
+  {
+   "w": "the",
+   "start": 40.76,
+   "end": 40.94
+  },
+  {
+   "w": "prices",
+   "start": 40.94,
+   "end": 41.28
+  },
+  {
+   "w": "stay",
+   "start": 41.28,
+   "end": 41.46
+  },
+  {
+   "w": "low.",
+   "start": 41.46,
+   "end": 41.63
+  },
+  {
+   "w": "In",
+   "start": 42.56,
+   "end": 42.72
+  },
+  {
+   "w": "the",
+   "start": 42.72,
+   "end": 42.88
+  },
+  {
+   "w": "1960s,",
+   "start": 42.88,
+   "end": 43.58
+  },
+  {
+   "w": "the",
+   "start": 43.61,
+   "end": 43.77
+  },
+  {
+   "w": "economy",
+   "start": 43.77,
+   "end": 44.42
+  },
+  {
+   "w": "grows",
+   "start": 44.42,
+   "end": 44.59
+  },
+  {
+   "w": "about",
+   "start": 44.59,
+   "end": 44.91
+  },
+  {
+   "w": "10%",
+   "start": 44.91,
+   "end": 45.39
+  },
+  {
+   "w": "a",
+   "start": 45.39,
+   "end": 45.56
+  },
+  {
+   "w": "year,",
+   "start": 45.56,
+   "end": 45.77
+  },
+  {
+   "w": "on",
+   "start": 46.03,
+   "end": 46.18
+  },
+  {
+   "w": "average.",
+   "start": 46.18,
+   "end": 46.62
+  },
+  {
+   "w": "Factories",
+   "start": 47.31,
+   "end": 47.76
+  },
+  {
+   "w": "never",
+   "start": 47.76,
+   "end": 48.21
+  },
+  {
+   "w": "stop.",
+   "start": 48.21,
+   "end": 48.44
+  },
+  {
+   "w": "1968.",
+   "start": 49.4,
+   "end": 50.24
+  },
+  {
+   "w": "Japan",
+   "start": 50.53,
+   "end": 50.9
+  },
+  {
+   "w": "passes",
+   "start": 50.9,
+   "end": 51.28
+  },
+  {
+   "w": "West",
+   "start": 51.28,
+   "end": 51.46
+  },
+  {
+   "w": "Germany.",
+   "start": 51.46,
+   "end": 52.02
+  },
+  {
+   "w": "Only",
+   "start": 52.31,
+   "end": 52.57
+  },
+  {
+   "w": "America",
+   "start": 52.57,
+   "end": 53.08
+  },
+  {
+   "w": "is",
+   "start": 53.08,
+   "end": 53.21
+  },
+  {
+   "w": "bigger.",
+   "start": 53.21,
+   "end": 53.47
+  },
+  {
+   "w": "But",
+   "start": 54.72,
+   "end": 54.94
+  },
+  {
+   "w": "success",
+   "start": 54.94,
+   "end": 55.39
+  },
+  {
+   "w": "comes",
+   "start": 55.39,
+   "end": 55.62
+  },
+  {
+   "w": "with",
+   "start": 55.62,
+   "end": 55.84
+  },
+  {
+   "w": "a",
+   "start": 55.84,
+   "end": 56.07
+  },
+  {
+   "w": "price.",
+   "start": 56.07,
+   "end": 56.29
+  },
+  {
+   "w": "In",
+   "start": 56.73,
+   "end": 56.95
+  },
+  {
+   "w": "the",
+   "start": 56.95,
+   "end": 57.16
+  },
+  {
+   "w": "1980s,",
+   "start": 57.16,
+   "end": 58.11
+  },
+  {
+   "w": "money",
+   "start": 58.14,
+   "end": 58.58
+  },
+  {
+   "w": "pours",
+   "start": 58.58,
+   "end": 58.79
+  },
+  {
+   "w": "into",
+   "start": 58.79,
+   "end": 59.23
+  },
+  {
+   "w": "land",
+   "start": 59.23,
+   "end": 59.45
+  },
+  {
+   "w": "and",
+   "start": 59.45,
+   "end": 59.66
+  },
+  {
+   "w": "stocks,",
+   "start": 59.66,
+   "end": 59.96
+  },
+  {
+   "w": "and",
+   "start": 59.99,
+   "end": 60.21
+  },
+  {
+   "w": "prices",
+   "start": 60.21,
+   "end": 60.64
+  },
+  {
+   "w": "climb",
+   "start": 60.64,
+   "end": 60.86
+  },
+  {
+   "w": "far",
+   "start": 60.86,
+   "end": 61.08
+  },
+  {
+   "w": "above",
+   "start": 61.08,
+   "end": 61.51
+  },
+  {
+   "w": "what",
+   "start": 61.51,
+   "end": 61.73
+  },
+  {
+   "w": "anything",
+   "start": 61.73,
+   "end": 62.38
+  },
+  {
+   "w": "is",
+   "start": 62.38,
+   "end": 62.6
+  },
+  {
+   "w": "really",
+   "start": 62.6,
+   "end": 63.03
+  },
+  {
+   "w": "worth.",
+   "start": 63.03,
+   "end": 63.25
+  },
+  {
+   "w": "Then,",
+   "start": 64.09,
+   "end": 64.4
+  },
+  {
+   "w": "in",
+   "start": 64.43,
+   "end": 64.65
+  },
+  {
+   "w": "the",
+   "start": 64.65,
+   "end": 64.88
+  },
+  {
+   "w": "early",
+   "start": 64.88,
+   "end": 65.33
+  },
+  {
+   "w": "1990s,",
+   "start": 65.33,
+   "end": 66.31
+  },
+  {
+   "w": "the",
+   "start": 66.75,
+   "end": 67.01
+  },
+  {
+   "w": "bubble",
+   "start": 67.01,
+   "end": 67.54
+  },
+  {
+   "w": "bursts.",
+   "start": 67.54,
+   "end": 67.8
+  },
+  {
+   "w": "And",
+   "start": 68.1,
+   "end": 68.42
+  },
+  {
+   "w": "growth",
+   "start": 68.42,
+   "end": 68.75
+  },
+  {
+   "w": "slows.",
+   "start": 68.75,
+   "end": 69.07
+  },
+  {
+   "w": "For",
+   "start": 69.64,
+   "end": 69.99
+  },
+  {
+   "w": "years.",
+   "start": 69.99,
+   "end": 70.34
+  },
+  {
+   "w": "In",
+   "start": 71.51,
+   "end": 71.72
+  },
+  {
+   "w": "2010,",
+   "start": 71.72,
+   "end": 72.41
+  },
+  {
+   "w": "a",
+   "start": 72.44,
+   "end": 72.65
+  },
+  {
+   "w": "new",
+   "start": 72.65,
+   "end": 72.86
+  },
+  {
+   "w": "rival",
+   "start": 72.86,
+   "end": 73.27
+  },
+  {
+   "w": "passes",
+   "start": 73.27,
+   "end": 73.69
+  },
+  {
+   "w": "Japan.",
+   "start": 73.69,
+   "end": 74.1
+  },
+  {
+   "w": "China",
+   "start": 74.54,
+   "end": 74.98
+  },
+  {
+   "w": "takes",
+   "start": 74.98,
+   "end": 75.2
+  },
+  {
+   "w": "second",
+   "start": 75.2,
+   "end": 75.63
+  },
+  {
+   "w": "place.",
+   "start": 75.63,
+   "end": 75.85
+  },
+  {
+   "w": "So",
+   "start": 76.91,
+   "end": 77.13
+  },
+  {
+   "w": "Japan",
+   "start": 77.13,
+   "end": 77.58
+  },
+  {
+   "w": "lost",
+   "start": 77.58,
+   "end": 77.8
+  },
+  {
+   "w": "a",
+   "start": 77.8,
+   "end": 78.03
+  },
+  {
+   "w": "war,",
+   "start": 78.03,
+   "end": 78.33
+  },
+  {
+   "w": "then",
+   "start": 78.58,
+   "end": 78.78
+  },
+  {
+   "w": "held",
+   "start": 78.78,
+   "end": 78.98
+  },
+  {
+   "w": "second",
+   "start": 78.98,
+   "end": 79.38
+  },
+  {
+   "w": "place",
+   "start": 79.38,
+   "end": 79.58
+  },
+  {
+   "w": "in",
+   "start": 79.58,
+   "end": 79.78
+  },
+  {
+   "w": "the",
+   "start": 79.78,
+   "end": 79.97
+  },
+  {
+   "w": "world",
+   "start": 79.97,
+   "end": 80.17
+  },
+  {
+   "w": "for",
+   "start": 80.17,
+   "end": 80.37
+  },
+  {
+   "w": "42",
+   "start": 80.37,
+   "end": 80.97
+  },
+  {
+   "w": "years.",
+   "start": 80.97,
+   "end": 81.17
+  },
+  {
+   "w": "And",
+   "start": 82.26,
+   "end": 82.42
+  },
+  {
+   "w": "it",
+   "start": 82.42,
+   "end": 82.57
+  },
+  {
+   "w": "all",
+   "start": 82.57,
+   "end": 82.73
+  },
+  {
+   "w": "started",
+   "start": 82.73,
+   "end": 83.04
+  },
+  {
+   "w": "with",
+   "start": 83.04,
+   "end": 83.2
+  },
+  {
+   "w": "a",
+   "start": 83.2,
+   "end": 83.36
+  },
+  {
+   "w": "radio",
+   "start": 83.36,
+   "end": 83.67
+  },
+  {
+   "w": "repair",
+   "start": 83.67,
+   "end": 83.98
+  },
+  {
+   "w": "shop.",
+   "start": 83.98,
+   "end": 84.14
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.15,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 1.6,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 2.0,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 2.4,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 3.3,
+   "file": "whoosh.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 5.3,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 5.6,
+   "file": "cheer.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 7.7,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 9.4,
+   "file": "rewind.wav",
+   "gain": 0.7
+  },
+  {
+   "t": 11.0,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 12.2,
+   "file": "chalk.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 12.9,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 13.4,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 14.1,
+   "file": "boom.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 15.5,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 16.3,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 16.65,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 17.3,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 17.65,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 18.3,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 18.65,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 19.9,
+   "file": "whoosh.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 20.2,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 22.4,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 23.4,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 23.9,
+   "file": "boom.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 25.9,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 27.9,
+   "file": "pop.wav",
+   "gain": 0.7
+  },
+  {
+   "t": 29.4,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 30.9,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 32.6,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 33.1,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 33.6,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 35.6,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 36.45,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 37.2,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 37.95,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 39.3,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 39.9,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 41.0,
+   "file": "coins.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 43.6,
+   "file": "coins.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 44.5,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 44.6,
+   "file": "coins.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 47.3,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 47.6,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 47.9,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 49.3,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 50.5,
+   "file": "arrow.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 51.4,
+   "file": "chalk.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 52.25,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 53.0,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 53.3,
+   "file": "cheer.wav",
+   "gain": 0.3
+  },
+  {
+   "t": 55.0,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 57.4,
+   "file": "coins.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 58.4,
+   "file": "coins.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 59.2,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 60.6,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 66.2,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 66.5,
+   "file": "boom.wav",
+   "gain": 0.8
+  },
+  {
+   "t": 68.3,
+   "file": "pop.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 70.3,
+   "file": "bell.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 71.1,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 72.0,
+   "file": "arrow.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 74.4,
+   "file": "chalk.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 74.7,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 75.0,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 77.5,
+   "file": "whoosh.wav",
+   "gain": 0.4
+  },
+  {
+   "t": 78.7,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 79.9,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 82.0,
+   "file": "whoosh.wav",
+   "gain": 0.5
+  },
+  {
+   "t": 82.2,
+   "file": "pop.wav",
+   "gain": 0.6
+  },
+  {
+   "t": 82.6,
+   "file": "pop.wav",
+   "gain": 0.6
+  }
+ ]
+}
